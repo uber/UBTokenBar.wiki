@@ -66,7 +66,7 @@ func tokenBarSizeDidChange(newTokenBarSize: CGSize) {
 
 Thats it!, build and run the app, you should have a token bar that works like what you see below! Enter some text and press enter, tap the x buttons to remove the token
 
-![Image of UBTokenBar Working](https://uber.box.com/shared/static/we2u789mbwsufkgust3ikcjejh66v0td.gif)
+![Image of UBTokenBar Working](https://uber-common-public.s3-us-west-2.amazonaws.com/ubtokenbar/ubtokenbargettingstarted.gif)
 
 ## Customizing UBTokenBar
 
